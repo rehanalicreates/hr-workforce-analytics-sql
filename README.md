@@ -46,3 +46,8 @@ and what the profile of a high-risk employee looks like.
 |------|-------------|
 | `hr_workforce_analytics.sql` | Complete SQL script — 8 sections, 35+ queries |
 | `hr_attrition.csv` | Raw IBM HR dataset — 1,470 employees |
+
+
+## 👤 Author
+**Rehan Ali** — Data Analyst
+[GitHub](https://github.com/rehanalicreates)
